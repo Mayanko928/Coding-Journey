@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>
+            Result-Summary
+        </title>
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+        
+        <style>
+            body{
+                font-family: 'Hanken Grotesk',sans-serif;
+
+                background-color: rgb(243, 242, 242);
+            }
+            
+            .layout{
+                border-radius: 25px;
+                background-color: white;
+                width: 750px;
+                height: 500px;
+                margin: 250px auto;
+                box-shadow: 0px 0px 200px rgba(126, 96, 175, 0.3);
+                display: grid;
+                grid-template-columns: 1fr 1fr;
+            }
+            .result{
+                border-radius: 25px;
+                background: linear-gradient(180deg, rgb(92, 36, 212) 45%, rgb(54, 54, 242) 100%);
+                width: 375px;
+                height: 500px;
+                display: grid;
+                grid-template-rows: 110px 220px 1fr;
+                align-items: center;
+                justify-items: center;
+                text-align: center;
+            }
+            .result-head{
+                color: rgb(176, 176, 176);
+                font-size: 30px;
+                font-weight: 700;
+                text-align: center;
+                margin-top: 15px;
+            }
+            .score{
+                width: 220px;
+                height: 220px;
+                border-radius: 120px;
+                background: linear-gradient(180deg, rgb(65, 26, 174) 0%, rgba(36, 33, 202, 0) 100%);
+                /* background-color: rgba(81, 12, 240, 0.6); */
+                border: none;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                flex-direction: column;
+            }
+            .summary{
+                display: grid;
+                grid-template-rows: 80px 250px 1fr;
+            }
+            .summary-title{
+                display: flex;
+                text-align: start;
+                align-items: end;
+                margin-left: 37px;
+                font-size: 30px;
+                font-weight: 700;
+                color: rgb(67, 66, 66);
+                /* justify-content: end; */
+            }
+            .stats{
+                display: flex;
+                flex-direction: column;
+                row-gap: 20px;
+                /* align-items: center; */
+                justify-content: center;
+                margin: auto 40px;
+            }
+            .icon{
+                height: 22px;
+            }
+            .marks{
+                color: rgb(73, 73, 73);
+                font-weight: 800;
+                margin-right: 5px;
+            }
+            .total{
+                color: gray;
+                font-weight: 700;
+            }
+            .continue{
+                width: 280px;
+                height: 50px;
+                background-color: rgb(55, 44, 81);
+                margin: auto auto;
+                border-radius: 25px;
+                color: white;
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                font-size: 20px;
+                cursor: pointer;
+            }
+        </style>
+
+        <body>
+            <div class="layout">
+                <div class="result">
+                    <div class="result-head">
+                        Your Result
+                    </div>
+                    <div  class="score">
+                        <p style="color: rgb(255, 255, 255); font-size: 55px; font-weight: 900; margin: 0px auto;">
+                            76
+                        </p>
+                        <p style="color: rgb(176, 176, 176); font-weight: 700 ;margin: 0;">
+                            of 100
+                        </p>
+                    </div>
+                    <div class="desciption">
+                        <p style="font-size: 30px; color: white; font-weight: 600; margin-top: 6px;">
+                            Great
+                        </p>
+                        <p style="font-size: 16px; font-weight: 600; color: rgb(176, 176, 176); width: 220px; margin-top: -5px; margin-bottom: 30px;">
+                            You scored higher than 65% of the people who have taken this tests.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="summary">
+                    <div class="summary-title">
+                        Summary
+                    </div>
+
+                    <div class="stats">
+                        <div class="stat-element" style="background-color: rgb(255, 0, 0,0.05); height: 40px; display: flex; align-items: center; border-radius: 10px;">
+                            <img class="icon" style="margin: auto 12px;" src="Logo/icon-reaction.svg">
+                            <div class="content" style="color: red; font-weight: 600; margin-right: 100px;">
+                                Reaction
+                            </div>
+                            <div class="marks">
+                                80
+                            </div>
+                            <p class="total">
+                                / 100
+                            </p>
+                        </div>
+
+                        <div class="stat-element" style="background-color: rgba(180, 130, 43, 0.05); height: 40px; display: flex; align-items: center; border-radius: 10px;">
+                            <img class="icon" style="margin: auto 12px;" src="Logo/icon-memory.svg">
+                            <div class="content" style="color: rgb(235, 194, 58); font-weight: 600; margin-right: 103px;">
+                                Memory
+                            </div>
+                            <div class="marks">
+                                92
+                            </div>
+                            <p class="total">
+                                / 100
+                            </p>
+                        </div>
+                        
+                        <div class="stat-element" style="background-color: rgba(5, 137, 56, 0.05); height: 40px; display: flex; align-items: center; border-radius: 10px;">
+                            <img class="icon" style="margin: auto 12px;" src="Logo/icon-verbal.svg">
+                            <div class="content" style="color: rgb(14, 192, 82); font-weight: 600; margin-right: 115px;">
+                                Verbal
+                            </div>
+                            <div class="marks">
+                                61
+                            </div>
+                            <p class="total">
+                                / 100
+                            </p>
+                        </div>
+                        
+                        <div class="stat-element" style="background-color: rgba(29, 8, 185, 0.05); height: 40px; display: flex; align-items: center; border-radius: 10px;">
+                            <img class="icon" style="margin: auto 12px;" src="Logo/icon-visual.svg">
+                            <div class="content" style="color: rgb(60, 8, 213); font-weight: 600; margin-right: 117px;">
+                                Visual
+                            </div>
+                            <div class="marks">
+                                73
+                            </div>
+                            <p class="total">
+                                / 100
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="continue">
+                        Continue
+                    </div>
+                </div>
+            </div>
+        </body>
+    </head>
+</html>

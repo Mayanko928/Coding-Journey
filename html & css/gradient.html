@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Gradient-Practice</title>
+        <style>
+            .text1{
+                display: inline-flex;
+                margin: 300px 200px;
+                /* padding: 30px 30px; */
+                width: 150px;
+                height: 150px;
+                border-radius: 90px;
+                text-align: center;
+                justify-content: center;
+                align-items: center;
+                /* background-color: blue; */
+                /* background: radial-gradient(circle at center, rgb(8, 0, 255) 0%, rgb(187, 255, 0) 100%); */
+                background: linear-gradient(0deg, rgb(8, 0, 255) 0%, rgb(187, 255, 0) 100%);
+                color: white;
+                font-family: Arial, Helvetica, sans-serif;
+                font-size: 25px;
+            }
+            .text2{
+                display: inline-flex;
+                margin: 300px 200px;
+                /* padding: 30px 30px; */
+                width: 150px;
+                height: 150px;
+                border-radius: 90px;
+                text-align: center;
+                justify-content: center;
+                align-items: center;
+                clip-path: polygon(50% 0%, 100% 50%, 50% 100%, 0% 50%);
+                background: 
+                    linear-gradient(135deg, #34d354 0%, transparent 50%),
+                    linear-gradient(225deg, #34d354 0%, transparent 50%),
+                    linear-gradient(45deg, #34d354 0%, transparent 50%),
+                    linear-gradient(315deg, #34d354 0%, transparent 50%),
+                    #0044cc
+                    ;
+                /* background-color: blue; */
+                /* background: radial-gradient(circle at center, rgb(8, 0, 255) 0%, rgb(187, 255, 0) 100%); */
+                /* background: linear-gradient(0deg, rgb(8, 0, 255) 0%, rgb(187, 255, 0) 100%); */
+                color: white;
+                font-family: Arial, Helvetica, sans-serif;
+                font-size: 25px;
+            }
+        </style>
+    </head>
+    <body>
+        <p class="text1">
+            HELLO
+        </p>
+        <p class="text2">
+            WORLD
+        </p>
+    </body>
+</html>
